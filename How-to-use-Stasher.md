@@ -32,7 +32,7 @@ There are three ways to recover them. Or more, you may find more!
 
 - Clicking on the `Restore All` button. This will essentially recover the whole tab group, including metadata, the title, color, and all of the associated tabs along with it. Cool!
 
-- Clicking on `Open`. This will do the same thing as clicking on the link directly. Booring!
+- Clicking on `Open`. This will do the same thing as clicking on the link directly.
 
 What if... you want to remove them?
 
@@ -47,6 +47,10 @@ This just makes sense. Hence we implemented it;
 > Just need to click `UNDO`, and then it will recover for you! No worries about that! See image below;
 
 <img width="490" height="89" alt="Screenshot 2026-07-17 at 17 38 32" src="https://github.com/user-attachments/assets/5c9ee3d5-5fc7-4b66-9c9e-08940cb08070" />
+
+- If you hover over a link on the right-most part of the Stasher manager, you will see an `x` icon pop up. If you click that, it will remove ONLY the URL you selected without removing the whole Stash. This is super useful for cleanup without having to unstash the whole thing.
+
+<img width="188" height="123" alt="Screenshot 2026-07-17 at 17 50 17" src="https://github.com/user-attachments/assets/83dac1cf-79a4-4a07-83b1-d8ddcafb50cf" />
 
 - If you click on `Delete All Stashes` it will go nuclear, but will give you a safety net pop up in case you accidentally clicked on it, see image below;
 

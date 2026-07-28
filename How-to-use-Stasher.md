@@ -64,13 +64,4 @@ We have built-in a few other ways to Stash, even if the typical workflow would b
 
 <img width="403" height="371" alt="Screenshot 2026-07-17 at 17 42 07" src="https://github.com/user-attachments/assets/a38671f4-5a18-4d08-b5f5-ee6548b7e60f" />
 
-- You can also press CMD+SHIFT+S on Mac, or CTRL+SHIFT+S on Windows/Linux to Stash. Cannot show you an image on that, so here's the proof;
-
-```
-      "suggested_key": {
-        "default": "Ctrl+Shift+S",
-        "mac": "Command+Shift+S"
-      },
-```
-
 Hope this helps, and I hope you enjoy using Stasher!

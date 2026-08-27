@@ -14,11 +14,19 @@ When you want to focus, or just stash something you have been working on, you ca
 
 On the right, you can pin your extension to have the extension always easy to access, and just... click it!
 
-What it will do once you click _while inside of a tab within the tab group you want to stash_ it will select all relevant tabs and the tab group itself and ... Stash it! Here's how it looks like after stashing a few of these;
+What it does depends on what you are looking at;
+
+- If you are inside a tab group, Stasher will save that group, including its title, color, and tabs.
+
+- If you are inside a normal, ungrouped tab, Stasher will save the ungrouped tabs in that window. Pinned tabs, empty new tabs, and Stasher itself stay right where they are. We do not need to stash Stasher inside Stasher. That feels dangerous.
+
+- If you select two or more tabs in the browser first, Stasher will save exactly those tabs. You can select them with `Ctrl`, `Cmd`, or `Shift`, depending on your browser and operating system. If they all belong to the same tab group, Stasher will remember that group's title and color too!
+
+Here's how the manager looks after stashing a few of these;
 
 <img width="953" height="210" alt="Screenshot 2026-07-17 at 17 27 42" src="https://github.com/user-attachments/assets/8e8c479f-ea33-4aa0-ae65-766987b24695" />
 
-Now that you have it stashed... You may be wondering;
+The manager opens automatically and stays pinned so it is easy to find again.
 
 ## How do you recover Stashes?
 
@@ -26,21 +34,29 @@ Super easy! Let me show you;
 
 <img width="383" height="140" alt="Screenshot 2026-07-17 at 17 33 02" src="https://github.com/user-attachments/assets/98b9b1d4-16b3-4321-9441-baa8875cb1a4" />
 
-There are three ways to recover them. Or more, you may find more!
+There are two ways to recover them. Or more, you may find more!
 
-- Directly click on the relevant link. It will not remove it from the Stash, and you can easily view it. This is a good way to temporarily view the status of something without having to unstash then stash again
+- Directly click on the relevant link. It will not remove it from the Stash, and you can easily view it. This is a good way to temporarily view the status of something without having to unstash then stash again.
 
-- Clicking on the `Restore All` button. This will essentially recover the whole tab group, including metadata, the title, color, and all of the associated tabs along with it. Cool!
+- Click the restore icon on the right side of the Stash. This will recover the whole thing. If it was a tab group, Stasher also restores the title, color, and all of the associated tabs along with it. Cool!
 
-- Clicking on `Open`. This will do the same thing as clicking on the link directly.
+Restoring the whole Stash removes its saved copy only after everything opens successfully. If Stasher cannot finish that cleanup, it keeps the saved copy and tells you instead of making your tabs disappear into the void.
 
-What if... you want to remove them?
+## Finding and organizing things
+
+Stashed a truly unreasonable number of tabs? I respect it.
+
+- Use the search box at the top to find anything by the Stash name, tab title, or URL.
+
+- Click the arrow beside a Stash to collapse or expand its links.
+
+- Click the pencil beside its name to edit the title or color. Press `Enter` to save, or `Escape` if you immediately regret everything.
 
 ## How do you remove Stashes?
 
 This just makes sense. Hence we implemented it;
 
-- If you press on `Delete` on the tab group, it will delete the tab group itself and the tabs associated.
+- If you press the delete icon on a Stash, it will delete the Stash itself and all the tabs associated with it.
 
 > Note: You can recover it back if you're quick enough!
 > There's a pop up that appears at the bottom when you do so.
@@ -56,12 +72,25 @@ This just makes sense. Hence we implemented it;
 
 <img width="461" height="217" alt="Screenshot 2026-07-17 at 17 41 31" src="https://github.com/user-attachments/assets/e8ac4ba2-b41e-480b-82ee-baadb1517ec2" />
 
-## Additional ways to Stash!
+## Importing, exporting, and keeping a backup
 
-We have built-in a few other ways to Stash, even if the typical workflow would be the one indicated above.
+The buttons at the top-right of the manager let you export everything to a Stasher JSON backup and import it again later.
 
-- If you right click on any website, you can Stash directly. Just like that. See image below;
+You can also import a plain text list. Put one tab on each line like this;
 
-<img width="403" height="371" alt="Screenshot 2026-07-17 at 17 42 07" src="https://github.com/user-attachments/assets/a38671f4-5a18-4d08-b5f5-ee6548b7e60f" />
+```text
+https://example.com | A very important tab
+https://example.org | Another extremely important tab
+```
+
+Separate batches with a blank line if you want them to become separate Stashes.
+
+Everything stays local. Stasher does not send your saved tabs anywhere, and it keeps working without an internet connection. Obviously the websites themselves may be less cooperative about that part.
+
+## One more way to Stash!
+
+You can assign a keyboard shortcut to `Stash current tabs` from your browser's extension shortcut page. In Chrome and most Chromium browsers, open `chrome://extensions/shortcuts`, find Stasher, and choose whatever combination your fingers enjoy.
+
+The shortcut follows the same rules as clicking the Stasher icon: selected tabs first, otherwise the current tab group, otherwise the ungrouped tabs in the window.
 
 Hope this helps, and I hope you enjoy using Stasher!

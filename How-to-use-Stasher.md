@@ -89,6 +89,10 @@ Everything stays local. Stasher does not send your saved tabs anywhere, and it k
 
 ## A few more ways to Stash!
 
+Select a Tab, Right-Click it, then click `Stash this tab` context menu. This will stash... the tab selected!
+
+<img width="225" height="379" alt="image" src="https://github.com/user-attachments/assets/7336aa67-6c21-4f7d-ad68-538106033122" />
+
 You can assign a keyboard shortcut to `Stash current tabs` from your browser's extension shortcut page. By default it is `Alt+Shift+S`!
 
 If you want to modify it, in Chrome and most Chromium browsers go to _**Settings --> Keyboard Shortcuts**_, then find Stasher, and choose whatever combination your fingers enjoy.

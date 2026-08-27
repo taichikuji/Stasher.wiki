@@ -87,10 +87,14 @@ Separate batches with a blank line if you want them to become separate Stashes.
 
 Everything stays local. Stasher does not send your saved tabs anywhere, and it keeps working without an internet connection. Obviously the websites themselves may be less cooperative about that part.
 
-## One more way to Stash!
+## A few more ways to Stash!
 
-You can assign a keyboard shortcut to `Stash current tabs` from your browser's extension shortcut page. In Chrome and most Chromium browsers, open `chrome://extensions/shortcuts`, find Stasher, and choose whatever combination your fingers enjoy.
+You can assign a keyboard shortcut to `Stash current tabs` from your browser's extension shortcut page. By default it is `Alt+Shift+S`!
 
-The shortcut follows the same rules as clicking the Stasher icon: selected tabs first, otherwise the current tab group, otherwise the ungrouped tabs in the window.
+If you want to modify it, in Chrome and most Chromium browsers go to _**Settings --> Keyboard Shortcuts**_, then find Stasher, and choose whatever combination your fingers enjoy.
+
+> Note: You can also find it by copy pasting `chrome://extensions/shortcuts` on the URL bar.
+
+Said shortcut follows the same rules as clicking the Stasher icon: selected tabs first, otherwise the current tab group, otherwise the ungrouped tabs in the window.
 
 Hope this helps, and I hope you enjoy using Stasher!

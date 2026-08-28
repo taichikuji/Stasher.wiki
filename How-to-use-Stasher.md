@@ -76,15 +76,6 @@ This just makes sense. Hence we implemented it;
 
 The buttons at the top-right of the manager let you export everything to a Stasher JSON backup and import it again later.
 
-You can also import a plain text list. Put one tab on each line like this;
-
-```text
-https://example.com | A very important tab
-https://example.org | Another extremely important tab
-```
-
-Separate batches with a blank line if you want them to become separate Stashes.
-
 Everything stays local. Stasher does not send your saved tabs anywhere, and it keeps working without an internet connection. Obviously the websites themselves may be less cooperative about that part.
 
 ## A few more ways to Stash!
@@ -93,7 +84,7 @@ Select a Tab, Right-Click it, then click `Stash this tab` context menu. This wil
 
 <img width="225" height="379" alt="image" src="https://github.com/user-attachments/assets/7336aa67-6c21-4f7d-ad68-538106033122" />
 
-You can assign a keyboard shortcut to `Stash current tabs` from your browser's extension shortcut page. By default it is `Alt+Shift+S`!
+You can assign a keyboard shortcut to `Stash current tabs` from your browser's extension shortcut page. By default it is `Alt+S`!
 
 If you want to modify it, in Chrome and most Chromium browsers go to _**Settings --> Keyboard Shortcuts**_, then find Stasher, and choose whatever combination your fingers enjoy.
 
